@@ -57,7 +57,7 @@ sudo dnf install -y vim-enhanced clang-tools-extra gcc fzf fd-find ripgrep git
 
 # nos dois
 mv ~/.vimrc ~/.vimrc.bak 2>/dev/null
-git clone https://github.com/SEU_USUARIO/vim-config.git ~/.vim
+git clone https://github.com/adoniscs/vim-config.git ~/.vim
 echo "export FZF_DEFAULT_COMMAND='fd --type f --hidden --exclude .git'" >> ~/.zshrc   # ou ~/.bashrc
 vim    # na primeira vez baixa os plugins
 ```
